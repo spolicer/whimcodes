@@ -14,7 +14,7 @@
   --white: 240, 240, 240;
   --grey: 231, 231, 231;
   width: 630px;
-     background: linear-gradient(173deg, rgba(var(--grey), 0.10) 80%, rgba(var(--alt), 0.15));
+     background: linear-gradient(173deg, rgba(var(--grey)) 80%, rgba(var(--alt), 0.15));
   border: 1px solid rgba(var(--black));
   border-radius: 20px;
       font-family: urbanist;
