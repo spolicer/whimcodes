@@ -1,0 +1,498 @@
+@font-face { font-family: 'virgo delight'; src: url('https://files.jcink.net/uploads2/oawskin2/fonts/Virgo_Delight.ttf'); }
+
+@font-face {
+    font-family: 'Kinda';
+    src: url('https://files.jcink.net/uploads2/clowncityx/Kinda_Regular.ttf');
+     }
+@font-face {
+    font-family: 'Dingbat';
+    src: url('https://files.jcink.net/uploads2/clowncityx/OhBearyCloudyDingbats_Regular.ttf');
+     }
+
+.oraora {
+     --black: 62, 62, 62;
+  --white: 240, 240, 240;
+  --grey: 231, 231, 231;
+  width: 630px;
+     background: linear-gradient(173deg, rgba(var(--grey), 0.10) 80%, rgba(var(--alt), 0.15));
+  border: 1px solid rgba(var(--black));
+  border-radius: 20px;
+      font-family: urbanist;
+    font-weight: 500;
+    font-size: 15.5px;
+    line-height: 25px;
+    position: relative;
+    margin: 25px auto;
+    border: 3px solid rgba(var(--white));
+    box-shadow: 0px 2px 5px rgba(var(--alt), 0.5);
+  overflow: hidden;
+}
+
+.ora-info::-webkit-scrollbar {
+  display: none;
+}
+
+.ora-tl::-webkit-scrollbar {
+  display: none;
+}
+
+
+.ora-top {
+  margin-top: 10px;
+  margin-right: 12.5px;
+  height: 250px;
+    background-size: 20px 20px;
+   background-image: radial-gradient(circle, rgba(var(--main), 0.35) 5%, #0000 10%);
+ border-bottom: 2px solid rgba(var(--white));
+}
+
+.ora-img {
+ position: absolute;
+    left: 0;
+    top: 0;
+    width: 210px;
+    height: 320px;
+    background-size: cover;
+   background-image: var(--hover);
+  outline:rgba(var(--white)) 2px solid;
+  outline-offset: 8px;
+    overflow: hidden;
+    z-index: 7;
+  border-radius: 0px 0px 10px 0px;
+}
+
+.ora-img overlay
+ {
+  background-image: linear-gradient(33deg,rgba(var(--main)), rgba(var(--alt),0.2) 60%);
+    position: absolute;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    z-index: 10;
+}
+
+.wyf-name {
+ position: absolute;
+    left: 180px;
+    top: 18px;
+    z-index: 28;
+}
+
+.wyf-name span{
+  display:block;
+  writing-mode:vertical-rl;
+  text-orientation:mixed;
+  font-family: virgo delight;
+  letter-spacing:4px;
+  font-size: 50px;
+  text-transform:uppercase;
+  color: transparent;
+  -webkit-text-stroke:1.35px rgba(var(--white));
+  z-index: 18;
+}
+
+.wfy-tarot {
+    position: absolute;
+    left: 20px;
+    bottom: 5px;
+    z-index: 17;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font: 900 8px Urbanist;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: rgba(var(--white));
+}
+
+.ora-count {
+position: absolute;
+    left: 227px;
+    top: 33px;
+    z-index: 17;
+    font: 600 14px Urbanist;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: rgba(var(--white));
+    background: linear-gradient(35deg, rgba(var(--main), 0.65) 0%, rgba(var(--alt), 0.7) 100%);
+    text-shadow: -1px 0 rgba(var(--main), .6), 0 1px rgba(var(--main), .6), 1px 0 rgba(var(--alt), .6), 0 -1px rgba(var(--alt), .6);
+    padding: 5px 8px;
+    border-radius: 10px 10px 0px 0px;
+  
+}
+
+.ora-info {
+  position: absolute;
+  top: 15px;
+  left: 220px;
+  width: 380px;
+  height: 228px;
+  overflow: auto;
+  border-radius: 0px 20px 0px 0px;
+     display: flex;
+    flex-wrap: wrap;
+    justify-items: flex-start;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: 5px;
+  margin: 5px 8px;
+
+}
+
+.ora-btm {
+  height: 450px;
+  width: 605px;
+  margin-left: 12px;
+  margin-bottom: 13px;
+  border-radius: 0px 0px 20px 20px;
+}
+
+.ora-btm:after {
+  content: '';
+    display: block;
+    position: absolute;
+    right: 20px;
+    bottom: 0px;
+    left: 0px;
+    height: 18%;
+    background-size: 20px 20px;
+    background-image: radial-gradient(circle, rgba(var(--main), 0.35) 10%, transparent 10%);
+    z-index: -1;
+}
+
+.oraora:after
+ {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 2px solid rgba(var(--white));
+    border-radius: 18px;
+    pointer-events: none;
+    z-index: 60;
+}
+
+
+/*===================*/
+/* ships and styling
+/*===================*/
+
+.ora-ship {
+flex: 1 0 auto;
+    background: #f4f4f4;
+     background: linear-gradient(150deg,rgba(var(--alt), 0.10) 0%, rgba(var(--white)) 50%);
+    border: 2px solid white;
+    box-shadow: 0px 3px 2px rgba(var(--alt), 0.30);
+  outline: 1px solid white;
+  outline-offset: -6px;
+    border-radius: 15px;
+    color: rgba(var(--black));
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
+    font-size: 10px;
+    font-weight: 600;
+    line-height: 10px;
+    margin: 2px;
+    padding: 10px 5px 8px;
+    position: relative;
+    text-transform: uppercase;
+}
+
+
+.ora-ship#like:before, #hate:before, #love:before, #family:before {
+    content: '\a137';
+  font-family: 'Starry';
+   color: rgba(var(--main));
+    font-size: 15px;
+    margin: 2px 5px 4px 0px;
+    padding: 5px;
+  font-weight: 300;
+  text-shadow: 1px 1px 1px rgba(var(--alt), 0.6);  
+}
+
+#hate:before { 
+   content: '\e908';
+   } 
+   
+#love:before { 
+content: '\a96';
+     }
+
+#family:before { 
+ content: '\e92a';
+}  
+
+.ora-shipkey {
+background-color: rgba(var(--grey));
+    color: rgba(var(--main), 0.75);
+    font-size: 12px;
+    line-height: 100%;
+    padding-left: 5px;
+  padding-right: 5px;
+    position: absolute;
+  font-weight: 900;
+    bottom: 455px;
+    right: 45px;
+    text-transform: uppercase;
+  z-index: 11;
+}
+
+#likekey:before, #hatekey:before, #lovekey:before, #familykey:before {
+    content: '\a137';
+  font-family: 'Starry';
+   color: rgba(var(--alt));
+    font-size: 15px;
+    margin: 2px 5px 4px 0px;
+    padding: 5px;
+  font-weight: 300;
+  text-shadow: 1px 1px 1px rgba(var(--alt), 0.6);  
+}
+
+#hatekey:before { 
+   content: '\e908';
+   } 
+   
+#lovekey:before { 
+content: '\a96';
+     }
+
+#familykey:before { 
+ content: '\e92a';
+}  
+
+/*===================*/
+/* thread tracking
+/*===================*/
+
+.ora-tl {
+    gap: 8px 10px;
+    height: calc(100% - 0px);
+    width: calc(103% - 50px);
+    padding: 0px 15px;
+    overflow: auto;
+    position: relative;
+  display: inline-flex;
+    align-content: flex-start;
+    flex-flow: row wrap;
+    flex-grow: 1;
+    gap: 5px;
+    overflow: auto;
+}
+
+.ora-date {
+    display: block;
+    position: sticky;
+    top: 0px;
+    width: 100%;
+  margin-bottom: 15px;
+    z-index: 6;
+    border-radius: 4px;
+    background-color: rgba(var(--grey));
+    height: 60px;
+    border-bottom: 2px solid rgba(var(--white));
+}
+
+
+.ora-date h1 {
+  text-align: right;
+font-size: 32px;
+  line-height: 25px;
+  font-family: virgo delight;
+  color: rgba(var(--black));
+text-shadow: 1.5px 1.5px 1px rgba(var(--main));
+}
+
+.ora-date h1:after {
+    content: "\e920 \e920";
+    letter-spacing: 10px;
+  font-size: 18px;
+    padding-left: 10px;
+  position: relative;
+  bottom: 2px;
+    font-family: Starry;
+    color: rgba(var(--alt), 0.8);
+  text-shadow: 1px 2px 1px rgba(var(--main), 0.7);
+}
+
+.ora-topic {
+background: linear-gradient(150deg, rgba(var(--main), 0.10) 0%, rgba(var(--white)) 50%);
+    border: 2px solid white;
+    border-radius: 15px;
+    align-content: flex-start;
+    flex-flow: wrap;
+    flex-grow: 2;
+    font-size: 15.5px;
+    line-height: 0px;
+    height: 55px;
+    min-width: calc(50% - 40px);
+padding: 12px 15px 30px;
+    position: relative;
+    text-transform: uppercase;
+    text-shadow: -1px 0 rgba(var(--white), 0.7), 0 1px rgba(var(--white), 0.7), 1px 0 rgba(var(--white), 0.7), 0 -1px rgba(var(--white), 0.7);
+}
+
+
+.ora-topic a {
+  background: -webkit-linear-gradient(left, rgba(var(--alt), 0.85), rgba(var(--main), 0.75));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  font-family: Virgo Delight;
+    text-shadow: none;
+  line-height: 18px;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    text-transform: lowercase;
+  padding-top: 15px;
+    text-align: right;
+  display: block;
+}
+
+.ora-topic:before {
+ content: '\e905';
+    font-family: 'Starry';
+    display: block;
+    position: absolute;
+    left: -50px;
+    top: 22px;
+    width: 15px;
+    height: 15px;
+    line-height: 25px;
+    padding: 25px 55px;
+    font-size: 55px;
+    background: -webkit-linear-gradient(left, rgba(var(--alt), 0.85), rgba(var(--main)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: none;
+    opacity: 0.25;
+}
+
+.ora-tl loc, .ora-tl event
+ {
+    background: rgba(var(--white), 0.7);
+    border: 1px solid rgba(var(--g1), 0.4);
+    border-radius: 5px;
+    color: rgba(var(--black), 0.65);
+    font-size:8px;
+    font-weight: 600;
+    line-height: 15px;
+    display: inline-block;
+    padding: 2px 8px;
+}
+
+
+.ora-tl event {
+    background: linear-gradient(35deg, rgba(var(--main), 0.75) 0%, rgba(var(--alt), 0.7) 100%);
+    color: rgba(var(--white));
+    border: 1px solid rgba(var(--white));
+    color: rgba(var(--white));
+    text-shadow: -1px 0 rgba(var(--main), .45), 0 1px rgba(var(--main), .45), 1px 0 rgba(var(--alt), .45), 0 -1px rgba(var(--alt), .45);
+}
+
+.ora-topic loc {
+ background: rgba(var(--alt), 0.1);
+    border: 1px solid rgba(var(--alt), 0.85);
+   text-shadow: -1px 0 rgba(var(--white), 0.8), 0 1px rgba(var(--white), 0.8), 1px 0 rgba(var(--white), 0.8), 0 -1px rgba(var(--white), 0.8);
+   color: rgba(var(--alt));
+}
+
+.ora-topic hr {
+    border: 0;
+    border-bottom: 1px solid rgba(var(--alt),0.45);
+  margin: 4px 5px;
+}
+
+.ora-topic ft {
+    color: rgba(var(--main));
+    font-size: 9px;
+    font-weight: 900;
+    line-height: 15px;
+    display: inline-block;
+    padding: 2px 5px;
+    text-shadow: -1px 0 rgba(var(--white), 0.8), 0 1px rgba(var(--white), 0.8), 1px 0 rgba(var(--white), 0.8), 0 -1px rgba(var(--white), 0.8);
+  max-width: 45%;
+}
+
+.ora-topic.fin {
+    filter: grayscale(1);
+  opacity: .8;
+}
+
+.ora-topic.fin:before {
+    content: '\e955';
+    font-family: starry;
+    font-size: 48px;
+}
+
+.oraora::selection {
+  background: rgba(var(--main));
+  color: rgba(var(--white));
+  text-shadow: none;
+}
+
+
+
+/*===================*/
+/* oc styles
+/*===================*/
+
+#bambi {
+--alt: 212, 140, 157;
+  --main: 176, 137, 163;
+    --hover: url(https://i.postimg.cc/fLSrmbTY/h16.png) ;
+}
+
+#esfir {
+ --alt: 201, 167, 139;
+  --main: 176, 155, 170;
+    --hover: url(https://i.postimg.cc/NFZMhgkz/h55.png) ;
+}
+
+#ezio {
+  --main: 96, 98, 143;
+    --alt: 171, 103, 120;
+    --hover: url(https://i.postimg.cc/Sxd564n8/h16.png);
+}
+
+#harper {
+ --main:141, 165, 225;
+  --alt:224, 168, 120;
+    --hover: url(https://i.postimg.cc/yY4WBkHW/h1.png);
+}
+
+#jasper {
+--main: 94, 95, 130;
+--alt: 151, 165, 199;
+    --hover: url(https://i.postimg.cc/fLnw5MH0/h25.png) ;
+}
+
+
+#jolie {
+--alt: 143, 194, 186;
+--main: 155, 156, 195;
+    --hover: url(https://i.postimg.cc/x1M5NLyq/jolie12.png) ;
+}
+
+#magpie {
+--alt: 219, 142, 107;
+--main:  155, 112, 165; 
+    --hover: url(https://i.postimg.cc/7YnZD33X/H07.png);
+}
+
+#misha {
+  --main: 155, 156, 172;
+--alt:  171, 155, 142;
+    --hover: url(https://i.postimg.cc/wv4ycTND/mikhail34.png);
+}
+
+#prue {
+--main: 152, 124, 155;
+  --alt: 153, 158, 141;
+    --hover: url(https://i.postimg.cc/hG2J3gwH/h20.png);
+}
+
+#riley {
+  --main:176, 106, 109;
+  --alt: 204, 147, 96;
+    --hover: url(https://i.postimg.cc/sXvctGYy/h38.png);
+}
