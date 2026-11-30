@@ -227,13 +227,13 @@ background-color: rgba(var(--grey));
     font-size: 9px;
     line-height: 100%;
     padding-left: 5px;
-  padding-right: 5px;
+    padding-right: 5px;
     position: absolute;
-  font-weight: 900;
-    bottom: 455px;
+    font-weight: 900;
+    bottom: 458px;
     right: 45px;
     text-transform: uppercase;
-  z-index: 11;
+    z-index: 11;
 }
 
 #likekey:before, #hatekey:before, #lovekey:before, #familykey:before {
