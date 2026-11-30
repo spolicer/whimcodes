@@ -108,7 +108,7 @@
 .ora-count {
 position: absolute;
     left: 227px;
-    top: 33px;
+    top: 294px;
     z-index: 17;
     font: 600 14px Urbanist;
     letter-spacing: 4px;
@@ -118,7 +118,6 @@ position: absolute;
     text-shadow: -1px 0 rgba(var(--main), .6), 0 1px rgba(var(--main), .6), 1px 0 rgba(var(--alt), .6), 0 -1px rgba(var(--alt), .6);
     padding: 5px 8px;
     border-radius: 10px 10px 0px 0px;
-  
 }
 
 .ora-info {
