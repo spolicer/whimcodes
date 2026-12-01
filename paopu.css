@@ -118,7 +118,7 @@
   text-transform:uppercase;
 }
 
-.paopu-post::before {
+.paopu-int::before {
   content: '';
     display: block;
     position: absolute;
@@ -127,7 +127,7 @@
     bottom: 0px;
     left: 0px;
     border-radius: 0px 0px 10px 10px;
-    background: linear-gradient(to bottom, rgba(var(--white), 0.10), rgba(var(--alt), 0.15));
+    background: linear-gradient(to bottom, rgba(var(--grey)), rgba(var(--alt), 0.15));
     z-index: -1;
 }
 
@@ -140,7 +140,8 @@
     left: 0px;
   height: 18%;
 background-size: 20px 20px;
-  background-image: radial-gradient(circle, rgba(var(--main), 0.25) 10%, transparent 10%);
+  background-image: radial-gradient(circle, rgba(var(--main), 0.15) 10%, transparent 10%);
+  opacity: 0.5;
     z-index: -1;
 }
 
