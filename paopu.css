@@ -88,7 +88,7 @@
 
 .paopu-int b {
   color: rgba(var(--main));
-    background: -webkit-linear-gradient(bottom left, rgba(var(--main)) 70%, rgba(var(--alt)));
+    background: -webkit-linear-gradient(143deg, rgba(var(--alt)), rgba(var(--main)));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     font-weight: 700;
@@ -264,8 +264,8 @@ padding-top: 50px;
 #ezio {
   --unicode:'\ee22';
   --aes: url(https://i.pinimg.com/736x/26/19/75/26197526e18296c7d7a71ca99e61d910.jpg);
-  --main: 53,36,77;
-    --alt: 164, 48, 63;
+  --main: 96, 98, 143;
+    --alt: 171, 103, 120;
 }
 
 #harper {
@@ -299,8 +299,8 @@ padding-top: 50px;
 #prue {
   --unicode:'\e92a';
   --aes: url(https://i.pinimg.com/736x/2e/fa/78/2efa784c1452f1236b1853e461b034f9.jpg);
- --main: 168, 118, 154;
-  --alt: 102, 107, 82;
+--main: 152, 124, 155;
+  --alt: 153, 158, 141;
 }
 
 #riley {
