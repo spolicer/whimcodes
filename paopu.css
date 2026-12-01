@@ -132,17 +132,17 @@
 }
 
 .paopu-post::after {
-  content: '';
+content: '';
     display: block;
     position: absolute;
     right: 20px;
     bottom: 0px;
     left: 0px;
-  height: 18%;
-background-size: 20px 20px;
-  background-image: radial-gradient(circle, rgba(var(--main), 0.15) 10%, transparent 10%);
-  opacity: 0.5;
-    z-index: -1;
+    height: 18%;
+    background-size: 20px 20px;
+    background-image: radial-gradient(circle, rgba(var(--main), 0.25) 10%, transparent 10%);
+    /* opacity: 1.5; */
+    z-index: 1;
 }
 
 .paopu:after
