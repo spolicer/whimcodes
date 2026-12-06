@@ -59,15 +59,17 @@
 }
 
 
-.paopu-my:after {
+.paopu-tag:after {
   content: "\e921 \e920";
+  position: absolute;
+      writing-mode: vertical-rl;
+  left: -68px;
     letter-spacing: 10px;
-  font-size: 15px;
+  font-size: 18px;
     padding: 0px;
-  position: relative;
-  bottom: 360px;
     font-family: Starry;
     color: rgba(var(--white));
+  z-index: 8;
 }
 
 .paupo-int {
